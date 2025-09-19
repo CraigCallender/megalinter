@@ -302,6 +302,9 @@ Note: Can be used with `oxsecurity/megalinter@beta` in your GitHub Action mega-l
   - [phpstan](https://phpstan.org/) from 2.1.25 to **2.1.26** on 2025-09-16
   - [kubescape](https://github.com/kubescape/kubescape) from 3.0.40 to **3.0.41** on 2025-09-17
   - [phpstan](https://phpstan.org/) from 2.1.26 to **2.1.27** on 2025-09-17
+  - [bash-exec](https://www.gnu.org/software/bash/) from 5.2.37 to **5.1.4** on 2025-09-19
+  - [mypy](https://mypy.readthedocs.io/en/stable/) from 1.18.1 to **1.17.1** on 2025-09-19
+  - [git_diff](https://git-scm.com) from 2.49.1 to **2.51.0** on 2025-09-19
 <!-- linter-versions-end -->
 
 ## [v8.8.0] - 2024-06-15

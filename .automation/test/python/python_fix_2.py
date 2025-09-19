@@ -7,10 +7,7 @@ import click  # pylint: disable=import-error
 import requests  # pylint: disable=import-error
 from dotenv import load_dotenv  # pylint: disable=import-error
 
-j = [1,
-     2,
-     3
-]
+j = [1, 2, 3]
 
 env = load_dotenv()
 api_url = getenv("API_URL", default="https://api.github.com/graphql")
